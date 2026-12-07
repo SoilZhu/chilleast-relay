@@ -1,0 +1,26 @@
+{
+  "name": "chilleast-llm-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ChillEast AI relay & R2 ICS subscription Worker (OpenAI-compatible, switchable upstream)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:dry": "wrangler deploy --dry-run",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "types": "wrangler types"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@cloudflare/workers-types": "^5.0.0",
+    "typescript": "^5.7.2",
+    "vitest": "~3.2.0",
+    "wrangler": "^4.0.0"
+  }
+}

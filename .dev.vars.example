@@ -1,0 +1,6 @@
+# local dev secrets (never commit)
+WORKER_API_KEY=dev-shared-key
+UPSTREAM_API_KEY=sk-dev-upstream-key
+# Optional overrides for local dev:
+# UPSTREAM_BASE_URL=https://api.siliconflow.cn/v1
+# UPSTREAM_MODEL=Qwen/Qwen3.5-4B
